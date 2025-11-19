@@ -1,0 +1,162 @@
+@font-face {
+    font-family: nerko;
+    src: url(../fonts/NerkoOne-Regular.ttf);
+}
+.second-color{
+    color: #585B5F;
+}
+.span-backColor{
+    background-color: #32383e;
+}
+body{
+    background-color: #272B30;
+    font-family: nerko ;
+}
+
+header{
+    position: relative;
+}
+header img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+header figure{
+    margin-bottom: 0;
+}
+nav{
+    background-color: #3A497B ;  
+    
+    transform: translateY(-50%);
+    z-index: 10;
+}
+.navbar h1
+{
+    color: white;
+    font-size: 25px;
+  
+}
+.navbar img{
+    width: 40px;
+    margin-right: 5px;
+    
+}
+.navbar .nav-link{
+
+    color: white;
+    transition: all .3s;
+    font-size: 18px;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active{
+    color: #09c;
+}
+
+/* card */
+.card-caption .free{
+    background-color: #3A497B;
+    border-radius: 5px;
+}
+footer .line{
+    width: 100%;
+    height: 1px;
+    background-color: #444;
+}
+.game-card{
+    
+    transition: all .5s ease;
+}
+.game-card:hover{
+    transform: scale(1.03);
+}
+.game-card:hover .free{
+    background-color: #09c;
+}
+.bottom-card{
+    background-color: #272B30;
+}
+.card-title{
+    min-height: 3em;
+    overflow: hidden;
+}
+.overlay{
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #272B30;
+    opacity: .4;
+    transition: all .3s;
+}
+.card-info figure{
+    position: relative;
+
+}
+.game-card:hover .overlay{
+    opacity: 0;
+}
+/* main in details */
+
+.container .icon{
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    border-radius: 50%;
+    padding: 5px;
+    position: absolute;
+    top: 70px;
+    right: 70px;
+    transition: all .3s;
+    
+    
+}
+.container .icon:hover{
+    color: #F9BD08;
+}
+
+
+/* spinner */
+
+.spinner {
+  width: 80px;
+  height: 80px;
+
+  position: relative;
+  margin: 100px auto;
+}
+
+.double-bounce1, .double-bounce2 {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #a70e0e;
+  opacity: 0.6;
+  position: absolute;
+  top: 0;
+  left: 0;
+  
+  -webkit-animation: sk-bounce 2.0s infinite ease-in-out;
+  animation: sk-bounce 2.0s infinite ease-in-out;
+}
+
+.double-bounce2 {
+  -webkit-animation-delay: -1.0s;
+  animation-delay: -1.0s;
+}
+
+@-webkit-keyframes sk-bounce {
+  0%, 100% { -webkit-transform: scale(0.0) }
+  50% { -webkit-transform: scale(1.0) }
+}
+
+@keyframes sk-bounce {
+  0%, 100% { 
+    transform: scale(0.0);
+    -webkit-transform: scale(0.0);
+  } 50% { 
+    transform: scale(1.0);
+    -webkit-transform: scale(1.0);
+  }
+}
